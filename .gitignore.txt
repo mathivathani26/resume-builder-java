@@ -1,0 +1,16 @@
+# Eclipse compiled output
+bin/
+*.class
+
+# Eclipse settings
+.settings/
+
+# JAR files (too large for GitHub)
+lib/*.jar
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE specific
+*.launch

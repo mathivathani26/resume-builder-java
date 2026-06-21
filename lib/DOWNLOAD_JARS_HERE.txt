@@ -1,0 +1,18 @@
+PLACE THE FOLLOWING JAR FILES IN THIS FOLDER:
+==============================================
+
+1. mysql-connector-j-8.0.33.jar
+   → https://dev.mysql.com/downloads/connector/j/
+
+2. itextpdf-5.5.13.3.jar
+   → https://repo1.maven.org/maven2/com/itextpdf/itextpdf/5.5.13.3/itextpdf-5.5.13.3.jar
+
+3. core-3.5.2.jar  (ZXing QR Code)
+   → https://repo1.maven.org/maven2/com/google/zxing/core/3.5.2/core-3.5.2.jar
+
+4. javase-3.5.2.jar  (ZXing JavaSE)
+   → https://repo1.maven.org/maven2/com/google/zxing/javase/3.5.2/javase-3.5.2.jar
+
+After placing all 4 JARs here, right-click your Eclipse project
+→ Build Path → Configure Build Path → Libraries → Add External JARs
+and select all 4 files.
